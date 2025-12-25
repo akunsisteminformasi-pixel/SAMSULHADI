@@ -1,0 +1,200 @@
+/* =====================================================
+                    GLOBAL STYLE
+   ===================================================== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f0f3f5;
+  color: #333;
+}
+
+/* =====================================================
+                        NAVBAR
+   ===================================================== */
+nav {
+  background: #00cc1f;
+  padding: 15px 0;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  width: 80%;
+  margin: auto;
+}
+
+nav ul li {
+  margin-right: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+nav a:hover {
+  opacity: 0.8;
+}
+
+nav a.active {
+  text-decoration: underline;
+}
+
+/* =====================================================
+                        CONTAINER
+   ===================================================== */
+.container {
+  width: 80%;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* =====================================================
+                        FOOTER
+   ===================================================== */
+footer {
+  background: #00cc00;
+  color: white;
+  text-align: center;
+  padding: 12px 0;
+  margin-top: 50px;
+}
+
+/* =====================================================
+                   HALAMAN TENTANG SAYA
+   ===================================================== */
+.about-container {
+  max-width: 800px;
+}
+
+.about-content {
+  display: flex;
+  gap: 25px;
+  margin-top: 25px;
+  align-items: flex-start;
+}
+
+.profile-img {
+  width: 170px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 3px solid #1800cc;
+}
+
+.about-text p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* =====================================================
+                   HALAMAN KONTAK (Gaya Card Modern)
+   ===================================================== */
+.contact-card-container {
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+.contact-card {
+  display: flex;
+  gap: 30px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card-info {
+  width: 40%;
+  font-size: 17px;
+}
+
+.card-info p {
+  margin: 15px 0;
+}
+
+.card-form {
+  width: 60%;
+}
+
+.card-form input,
+.card-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.card-form textarea {
+  height: 110px;
+  resize: vertical;
+}
+
+.card-form button {
+  background: #00cc4b;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.card-form button:hover {
+  background: #00a82d;
+}
+
+/* =====================================================
+                      RESPONSIVE HP
+   ===================================================== */
+@media (max-width: 700px) {
+  nav ul {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-img {
+    margin: auto;
+  }
+
+  .contact-card {
+    flex-direction: column;
+  }
+
+  .card-info,
+  .card-form {
+    width: 100%;
+    text-align: center;
+  }
+
+  .card-form button {
+    width: 100%;
+  }
+}
